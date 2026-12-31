@@ -1,48 +1,86 @@
-# RaiFA
+<img width="100%" src="assets/banner.webp" alt="RaiFA">
 
-I build web apps and Windows tools. I’m especially interested in small interface decisions, like how to preview a crosshair without leaving a game or switch audio tracks without losing your place in a film.
+## Selected projects
 
-## Web apps
+I build web apps and Windows tools, from Minecraft interfaces to voice controls.
 
-### YuanShen · Digital storefront
+<table>
+<tr>
+<td width="50%" valign="top">
+<img width="100%" src="assets/kiri.webp" alt="A red cape above a misty voxel valley"><br>
+<strong>Kiri Visuals</strong><br>
+Minecraft launcher &amp; HUD<br>
+<sub>Java · Fabric</sub>
+</td>
+<td width="50%" valign="top">
+<img width="100%" src="assets/yuanshen.webp" alt="Red lanterns above a harbor market"><br>
+<strong>YuanShen</strong><br>
+Digital storefront<br>
+<sub>JavaScript · Netlify</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img width="100%" src="assets/luma.webp" alt="A projector beam over velvet seats"><br>
+<strong>Luma</strong><br>
+Desktop media player<br>
+<sub>C++ · WebView2</sub>
+</td>
+<td width="50%" valign="top">
+<img width="100%" src="assets/jarvis.webp" alt="A red waveform across a black field"><br>
+<strong>Jarvis</strong><br>
+Voice assistant<br>
+<sub>C++ · Vosk</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img width="100%" src="assets/focus.webp" alt="An open notebook by a rainy window"><br>
+<strong>Focus EGE</strong><br>
+Study planner &amp; timer<br>
+<sub>JavaScript · CSS</sub>
+</td>
+<td width="50%" valign="top">
+<img width="100%" src="assets/genshinf.webp" alt="A red F key on a dark keyboard"><br>
+<strong>GenshinF</strong><br>
+Keyboard utility<br>
+<sub>C · Win32 API</sub>
+</td>
+</tr>
+</table>
+
+<details>
+<summary><strong>Project details in English</strong></summary>
+
+### Web apps
+
+**YuanShen**
 
 A bilingual storefront for digital goods. Customers can browse the catalog in English or Russian, apply a discount code and review the total before sending an order through Telegram. Signed-in users can return to their cart and view past orders.
 
-`JavaScript` `HTML` `CSS` `Netlify Functions` `Netlify Blobs`
-
-### Focus EGE · Study planner
+**Focus EGE**
 
 A one-week exam planner that brings daily tasks, a focus timer and progress tracking into one view. It saves completed tasks and study sessions in the browser, so you can pick up where you left off without creating an account.
 
-`JavaScript` `HTML` `CSS` `localStorage`
+### Windows apps
 
-## Windows apps
-
-### Kiri Visuals · Minecraft interface
+**Kiri Visuals**
 
 A launcher and Fabric mod for Minecraft Java Edition. An in-game wheel lets players preview eight crosshairs before choosing one. Players can also adjust the HUD, draw their own crosshair and export it as a resource pack.
 
-`Java` `Fabric` `C`
-
-### Luma · Media player
+**Luma**
 
 A desktop library and video player with favorites and watch history. When a film has multiple language versions, the player remembers the selection and keeps the playback position when switching versions. Subtitles can be selected independently.
 
-`C++` `WebView2` `JavaScript`
-
-### Jarvis · Voice assistant
+**Jarvis**
 
 A Russian-language voice assistant that understands commands such as “set the volume to 20 percent and start a five-minute timer.” Speech recognition runs locally. An optional Ollama integration handles open-ended questions.
 
-`C++` `Vosk` `WebView2` `Ollama`
-
-### GenshinF · Keyboard utility
+**GenshinF**
 
 A small Windows utility for repeating a single keypress. A global shortcut and a delayed start let the user control the utility while another window is active. Sound cues signal when repetition starts and stops.
 
-`C` `Win32 API`
-
----
+</details>
 
 <details>
 <summary><strong>Описание проектов на русском</strong></summary>
@@ -65,4 +103,4 @@ A small Windows utility for repeating a single keypress. A global shortcut and a
 
 </details>
 
-*I used ChatGPT to help develop these projects. This portfolio describes the prototypes. Their source code is private.*
+<sub>I built these projects with help from ChatGPT. The source code is private.</sub>
